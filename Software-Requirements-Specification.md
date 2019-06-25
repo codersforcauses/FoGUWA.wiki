@@ -8,9 +8,11 @@ FoGUWA is a web app that primarily displays an interactive map of the native flo
 * FOGUWA will get and show the current location of the user on the app.
 * It will show the location of nearby flora as an overlay on the map.
 * Tapping on the plant icon will display a popup with more information.
-* Admins will be able modify and add flora on the map.
+* The map must have a legend.
+* The app must have a menu that will contain links to other required pages.
+* Admins will be able modify and add flora on the map (Phase 2).
 
 ## Non Functional Requirements
-* The app will load in under 1 second.
+* The app should load in under 3 seconds.
 * The app will look good and suit the 'flora' theme.
 * The app will be easy and intuitive to use.
